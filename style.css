@@ -1,0 +1,79 @@
+/*Reset*/
+*{
+    margin: o;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: arial,sans-serif;
+    line-height: 1.6;
+    background: #f9f9f9;
+    color: #333;
+}
+
+/*Navbar*/
+nav{
+    background: #222;
+    padding: 1em;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+nav ul li{
+    margin: o 15px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    color: #ff9800;
+}
+
+/*Sections*/
+section{
+    padding: 50px;
+    text-align: center;
+}
+
+/*Projects*/
+.project{
+    margin: 20px auto;
+    max-width: 500px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px;
+}
+.project img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+/*contact form*/
+form{
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: auto;
+}
+form input, form textarea, form button{
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 1em;
+}
+form button{
+    background: #222;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+form button:hover{
+    background: #ff9800;
+}
+
+
